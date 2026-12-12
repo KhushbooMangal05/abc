@@ -1,6 +1,9 @@
 
 const Dashbaord = async (req, res) => {
-    res.send("Welcome Use to Dashboard");
+    const data = "Welcome";
+    const a  ="1"
+    res.send("Welcome Use to Dashboardd"+ data + a);
+
 }
 
 module.exports = Dashbaord
